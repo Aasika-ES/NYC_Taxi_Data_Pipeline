@@ -1,0 +1,13 @@
+logs/
+logging-test.py
+ml_pipeline.log
+dags/__pycache__/*
+*.pyc
+**__pycache__/*
+dump/*
+superset/dashboard/.DS_Store
+ml_pipeline.log
+.env
+datadog.yml
+codeviz-diagram-2025-02-03T13-29-40.drawio
+.DS_Store
